@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Muhammad Abish Baig 👋</h1>
 
 <p align="center">
-  <b>Backend Engineer</b> · Lahore, Pakistan<br/>
+  <b>Software Engineer</b> · Lahore, Pakistan<br/>
   I build fast, reliable APIs and the systems behind them.
 </p>
 
@@ -22,6 +22,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
   <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
